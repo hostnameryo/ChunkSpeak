@@ -1,0 +1,6 @@
+{
+  "name": "ChunkSpeak US — 英語チャンクフラッシュカード",
+  "description": "ネイティブアメリカン音声・聞こえ方カタカナ・日本語意味・実践例文で250の頻出英語チャンクを効率よく暗記できるフラッシュカード学習アプリ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
